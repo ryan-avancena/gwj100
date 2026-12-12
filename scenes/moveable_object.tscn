@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cobn8lv5bfcj0"]
+
+[ext_resource type="Script" uid="uid://dxxw56c35ls3k" path="res://scripts/clickable_area.gd" id="1_fygij"]
+[ext_resource type="Script" uid="uid://dj6yfbv80mw2n" path="res://scripts/moveable_object.gd" id="1_sbsyn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2ndh"]
+
+[node name="MoveableObject" type="Node2D" unique_id=108630565]
+script = ExtResource("1_sbsyn")
+
+[node name="ClickableArea" type="Area2D" parent="." unique_id=103513902]
+position = Vector2(0, 1)
+scale = Vector2(1.8800007, 1.8799986)
+script = ExtResource("1_fygij")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ClickableArea" unique_id=1830918721]
+scale = Vector2(0.9821561, 0.9931659)
+shape = SubResource("RectangleShape2D_c2ndh")
+
+[connection signal="input_event" from="ClickableArea" to="ClickableArea" method="_on_input_event"]
