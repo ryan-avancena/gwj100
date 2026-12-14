@@ -15,7 +15,7 @@ func _ready() -> void:
 func _unhandled_input(event):
 	if event.is_action_pressed("click"):
 		mouse_pos = get_global_mouse_position()
-		print(mouse_pos)
+		#print(mouse_pos)
 		if movement_bounds.has_area():
 			target = mouse_pos.clamp(movement_bounds.position, movement_bounds.end)
 		else:
