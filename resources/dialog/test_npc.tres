@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Dialog" format=3 uid="uid://bv1l2782omjbt"]
+
+[ext_resource type="Script" uid="uid://b4k2rovm12js6" path="res://scripts/dialog.gd" id="1_31k5o"]
+[ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="1_45ff0"]
+
+[resource]
+script = ExtResource("1_31k5o")
+speaker_name = "Speaker 1"
+portrait = ExtResource("1_45ff0")
+lines = Array[String](["Hello.", "I'm speaker one."])
+metadata/_custom_type_script = "uid://b4k2rovm12js6"

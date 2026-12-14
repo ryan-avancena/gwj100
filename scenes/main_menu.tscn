@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ddsyvjnqwk6un"]
+
+[ext_resource type="Script" uid="uid://cghieqv5ax838" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+
+[node name="Main Menu" type="Control" unique_id=1260106854]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_l6cm7")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1891278255]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonManager" type="VBoxContainer" parent="CenterContainer" unique_id=441815019]
+layout_mode = 2
+
+[node name="Start" type="Button" parent="CenterContainer/ButtonManager" unique_id=1670133119]
+layout_mode = 2
+text = "Start"
+
+[node name="Options" type="Button" parent="CenterContainer/ButtonManager" unique_id=1971277286]
+layout_mode = 2
+text = "Options"
+
+[node name="Quit" type="Button" parent="CenterContainer/ButtonManager" unique_id=1942531997]
+layout_mode = 2
+text = "Quit"
+
+[connection signal="pressed" from="CenterContainer/ButtonManager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CenterContainer/ButtonManager/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="CenterContainer/ButtonManager/Quit" to="." method="_on_quit_pressed"]

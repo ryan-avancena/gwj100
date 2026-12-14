@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dwv5g5dupbwge"]
+
+[ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="1_hnb0n"]
+
+[node name="MapPuzzle" type="Control" unique_id=744891788]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Grid" type="GridContainer" parent="." unique_id=482377340]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+columns = 3
+
+[node name="Slot" type="Panel" parent="Grid" unique_id=1404405123]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot2" type="Panel" parent="Grid" unique_id=2019360910]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot3" type="Panel" parent="Grid" unique_id=1607644060]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot4" type="Panel" parent="Grid" unique_id=960936119]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot5" type="Panel" parent="Grid" unique_id=1555650531]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot6" type="Panel" parent="Grid" unique_id=1004700911]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot7" type="Panel" parent="Grid" unique_id=1724203970]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot8" type="Panel" parent="Grid" unique_id=1366325484]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Slot9" type="Panel" parent="Grid" unique_id=438857203]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Tray" type="HBoxContainer" parent="." unique_id=522238569]
+layout_mode = 0
+offset_top = 4.0
+offset_bottom = 4.0
+
+[node name="Piece" type="TextureRect" parent="Tray" unique_id=8569382]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("1_hnb0n")
+expand_mode = 1
+stretch_mode = 5

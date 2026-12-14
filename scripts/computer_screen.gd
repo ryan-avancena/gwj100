@@ -1,7 +1,7 @@
 extends CanvasLayer
 
-@onready var button: Button = $PanelContainer/VBoxContainer/Button
+@onready var CloseButton: Button = $PanelContainer/VBoxContainer/Close
 
 func _ready() -> void:
 	hide()
-	button.pressed.connect(hide)
+	CloseButton.pressed.connect(hide)
