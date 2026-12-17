@@ -2,11 +2,13 @@
 
 [ext_resource type="Script" uid="uid://27kyg4ef5ksf" path="res://scripts/computer_screen.gd" id="1_ucd4v"]
 [ext_resource type="PackedScene" uid="uid://dwv5g5dupbwge" path="res://scenes/map_puzzle.tscn" id="2_gkxp2"]
+[ext_resource type="Texture2D" uid="uid://cwre6kejxme71" path="res://assets/map.png" id="2_hd5qy"]
 
 [node name="ComputerScreen" type="CanvasLayer" unique_id=1606791965]
 script = ExtResource("1_ucd4v")
 
 [node name="Dim" type="ColorRect" parent="." unique_id=701760518]
+visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -20,19 +22,24 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -268.0
-offset_top = -164.25
-offset_right = 268.0
-offset_bottom = 164.25
+offset_left = -370.5
+offset_top = -229.125
+offset_right = 370.5
+offset_bottom = 229.125
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=410904502]
+[node name="Map" type="TextureRect" parent="PanelContainer" unique_id=378989819]
 layout_mode = 2
+texture = ExtResource("2_hd5qy")
+expand_mode = 3
 
-[node name="Close" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1237576095]
+[node name="Close" type="Button" parent="PanelContainer" unique_id=1237576095]
 layout_mode = 2
 text = "close"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=410904502]
+layout_mode = 2
 
 [node name="MapPuzzle" parent="PanelContainer/VBoxContainer" unique_id=744891788 instance=ExtResource("2_gkxp2")]
 layout_mode = 2
