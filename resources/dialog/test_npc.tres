@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Dialog" format=3 uid="uid://bv1l2782omjbt"]
 
 [ext_resource type="Script" uid="uid://b4k2rovm12js6" path="res://scripts/dialog.gd" id="1_31k5o"]
-[ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="1_45ff0"]
+[ext_resource type="Texture2D" uid="uid://cxam7g525wy3v" path="res://assets/pigtails.png" id="1_45ff0"]
 
 [resource]
 script = ExtResource("1_31k5o")
