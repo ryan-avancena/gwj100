@@ -2,18 +2,63 @@
 
 [ext_resource type="Script" uid="uid://dwb0fum3hqlnc" path="res://scripts/npc_dialog.gd" id="1_l38uh"]
 [ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="2_uhh60"]
+[ext_resource type="FontFile" uid="uid://v8gibwesd62h" path="res://assets/fonts/Cutive_Mono/CutiveMono-Regular.ttf" id="3_5m3vx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d8ebp"]
 
 [node name="NPCDialog" type="CanvasLayer" unique_id=1117216478]
 script = ExtResource("1_l38uh")
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1872961675]
-anchors_preset = 12
-anchor_top = 1.0
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1031032011]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -327.0
+offset_top = -113.0
+offset_right = 336.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1764706, 0.05490196, 0.011764706, 1)
+
+[node name="Panel" type="Panel" parent="." unique_id=1259677003]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -384.0
+offset_top = -208.0
+offset_right = 385.0
+offset_bottom = 229.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_d8ebp")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1077416977]
+visible = false
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -27.0
 grow_horizontal = 2
-grow_vertical = 0
+grow_vertical = 2
+color = Color(0.2015267, 0.20152655, 0.20152658, 0.36078432)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1872961675]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -287.25
+offset_top = -64.0
+offset_right = 287.25
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=361107194]
 layout_mode = 2
@@ -33,12 +78,15 @@ size_flags_horizontal = 3
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1191419326]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_5m3vx")
+theme_override_font_sizes/font_size = 24
 text = "Character"
 
 [node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1899098792]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("3_5m3vx")
 text = "sample dialog here ..."
 fit_content = true
 
@@ -48,10 +96,13 @@ alignment = 2
 
 [node name="Next" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/ButtonRow" unique_id=1386781715]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_5m3vx")
 text = "Next"
 
 [node name="Close" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/ButtonRow" unique_id=1097511819]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_5m3vx")
 text = "Close"

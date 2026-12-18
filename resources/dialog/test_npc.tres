@@ -5,7 +5,7 @@
 
 [resource]
 script = ExtResource("1_31k5o")
-speaker_name = "Speaker 1"
+speaker_name = "Girl"
 portrait = ExtResource("1_45ff0")
-lines = Array[String](["Hello.", "I'm speaker one."])
+lines = Array[String](["Hello.", "I'm speaker one.", "You ever wonder what the world outside of this place looks like?"])
 metadata/_custom_type_script = "uid://b4k2rovm12js6"

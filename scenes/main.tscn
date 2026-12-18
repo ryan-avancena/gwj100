@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://7gqsibfyx36" path="res://scenes/computer.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://b4lacijj7ojy4" path="res://scenes/computer_screen.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://cf1op6ktijxdh" path="res://scenes/npc.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://cif2gnk5f14cm" path="res://scenes/tent.tscn" id="7_85g3d"]
 [ext_resource type="PackedScene" uid="uid://veqmlkyap5rq" path="res://scenes/npc_dialog.tscn" id="7_o6xl0"]
 [ext_resource type="Resource" uid="uid://bv1l2782omjbt" path="res://resources/dialog/test_npc.tres" id="7_tipki"]
 
@@ -30,11 +31,15 @@ mouse_filter = 2
 visible = false
 
 [node name="Computer" parent="." unique_id=224501320 instance=ExtResource("4_jyhfs")]
+visible = false
 position = Vector2(-271, -289)
 
 [node name="NPC" parent="." unique_id=295290812 instance=ExtResource("6_tefeu")]
 position = Vector2(-109, -336)
 dialog = ExtResource("7_tipki")
+
+[node name="Tent" parent="." unique_id=959617197 instance=ExtResource("7_85g3d")]
+position = Vector2(-569, -105)
 
 [node name="UI" type="Node" parent="." unique_id=1483412539]
 
@@ -42,3 +47,4 @@ dialog = ExtResource("7_tipki")
 visible = false
 
 [node name="NPCDialog" parent="UI" unique_id=1117216478 instance=ExtResource("7_o6xl0")]
+visible = false

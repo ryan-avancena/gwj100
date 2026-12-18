@@ -34,12 +34,14 @@ layout_mode = 2
 texture = ExtResource("2_hd5qy")
 expand_mode = 3
 
-[node name="Close" type="Button" parent="PanelContainer" unique_id=1237576095]
-layout_mode = 2
-text = "close"
-
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=410904502]
 layout_mode = 2
+
+[node name="Close" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1237576095]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+text = "close"
 
 [node name="MapPuzzle" parent="PanelContainer/VBoxContainer" unique_id=744891788 instance=ExtResource("2_gkxp2")]
 layout_mode = 2

@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@onready var CloseButton: Button = $PanelContainer/VBoxContainer/Close
+@onready var CloseButton: Button = %Close
 
 func _ready() -> void:
 	hide()

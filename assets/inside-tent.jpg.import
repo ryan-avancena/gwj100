@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cr8mx333ewqn3"
-path="res://.godot/imported/wall and floor tiles.png-95a3257962790182188af453a253a300.ctex"
+uid="uid://1sboiiexolhk"
+path="res://.godot/imported/inside-tent.jpg-8fdff0a9aea5df39389c54cb0836c812.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/wall and floor tiles.png"
-dest_files=["res://.godot/imported/wall and floor tiles.png-95a3257962790182188af453a253a300.ctex"]
+source_file="res://assets/inside-tent.jpg"
+dest_files=["res://.godot/imported/inside-tent.jpg-8fdff0a9aea5df39389c54cb0836c812.ctex"]
 
 [params]
 

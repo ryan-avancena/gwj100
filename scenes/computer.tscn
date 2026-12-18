@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://7gqsibfyx36"]
 
 [ext_resource type="Script" uid="uid://chhx4ny7i63f0" path="res://scripts/computer.gd" id="1_om4aa"]
-[ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="2_8pqrt"]
+[ext_resource type="Texture2D" uid="uid://6bvvirrufmbo" path="res://assets/computer.jpg" id="2_8pqrt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c2ndh"]
-size = Vector2(105, 99)
+size = Vector2(611, 605)
 
 [node name="Computer" type="Area2D" unique_id=224501320]
 script = ExtResource("1_om4aa")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=828022286]
-position = Vector2(44.5, 45.5)
-shape = SubResource("RectangleShape2D_c2ndh")
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1668226321]
-position = Vector2(45, 45)
-scale = Vector2(0.8281249, 0.78124994)
+position = Vector2(299.5, 301)
+scale = Vector2(0.50083333, 0.49833333)
 texture = ExtResource("2_8pqrt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=828022286]
+position = Vector2(297.5, 298.5)
+shape = SubResource("RectangleShape2D_c2ndh")

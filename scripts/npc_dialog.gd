@@ -12,7 +12,7 @@ var current_dialog: Dialog
 func _ready() -> void:
 	hide()
 	close.pressed.connect(hide)
-	next.pressed.connect(next_line)
+	#next.pressed.connect(next_line)
 	
 func start(dialog: Dialog) -> void:
 	if dialog == null:
@@ -27,13 +27,15 @@ func start(dialog: Dialog) -> void:
 	show()
 	
 func show_line() -> void:
-	rich_text_label.text = current_dialog.lines[line_index]
+	rich_text_label.text = "\n\n".join(current_dialog.lines)
+
+	#rich_text_label.text = current_dialog.lines[line_index]
 	
-func next_line() -> void:
-	line_index += 1
-	if line_index >= current_dialog.lines.size():
-		hide()
-	else:
-		show_line()
+#func next_line() -> void:
+	#line_index += 1
+	#if line_index >= current_dialog.lines.size():
+		#hide()
+	#else:
+		#show_line()
 	
 	

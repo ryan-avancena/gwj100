@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://cf1op6ktijxdh"]
 
 [ext_resource type="Script" uid="uid://7gv11tequ3t5" path="res://scripts/npc.gd" id="1_abqhh"]
-[ext_resource type="Texture2D" uid="uid://cxam7g525wy3v" path="res://assets/pigtails.png" id="2_abqhh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d8ebp"]
 size = Vector2(110, 110)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nh2m4"]
+load_path = "res://.godot/imported/pigtails.png-ddab1d40562bb1d44134c312be311cba.ctex"
 
 [node name="NPC" type="Area2D" unique_id=295290812]
 script = ExtResource("1_abqhh")
@@ -16,4 +18,4 @@ shape = SubResource("RectangleShape2D_d8ebp")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=498385848]
 position = Vector2(45, 44.999996)
 scale = Vector2(0.859375, 0.859375)
-texture = ExtResource("2_abqhh")
+texture = SubResource("CompressedTexture2D_nh2m4")
