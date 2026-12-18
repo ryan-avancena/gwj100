@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Dialog" format=3]
+
+[ext_resource type="Script" uid="uid://b4k2rovm12js6" path="res://scripts/dialog.gd" id="1_dialog"]
+[ext_resource type="Resource" path="res://resources/characters/lieutenant.tres" id="2_lt"]
+
+[resource]
+script = ExtResource("1_dialog")
+speaker = ExtResource("2_lt")
+lines = Array[String](["(grabs a knife from his pocket)", "Last time I saw somebody with that big-a** W, they [insert something here]. Now what could possibly make you any different from the rest of the [...]?", "(begins to cough and holds his chest tight, starts frantically reaching for his pockets only to find nothing)", "(wheezing while the player stares at him)\n… Don’t you dare say I have an addiction."])

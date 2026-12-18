@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl5vxvv6h8vb7"
-path="res://.godot/imported/SCi-fi assets planet one.png-3913db6e97b64ae2b6c26c65fe1fb2da.ctex"
+uid="uid://r60motgedqgt"
+path="res://.godot/imported/tent_room.png-dc5b2762d79fa42e325953fc12e92160.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/SCi-fi assets planet one.png"
-dest_files=["res://.godot/imported/SCi-fi assets planet one.png-3913db6e97b64ae2b6c26c65fe1fb2da.ctex"]
+source_file="res://assets/tent_room.png"
+dest_files=["res://.godot/imported/tent_room.png-dc5b2762d79fa42e325953fc12e92160.ctex"]
 
 [params]
 

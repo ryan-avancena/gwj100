@@ -44,6 +44,20 @@ text = "Options"
 layout_mode = 2
 text = "Quit"
 
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=511653760]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -1.0
+offset_top = 77.0
+offset_bottom = 276.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(0.1764706, 0.05490196, 0.011764706, 1)
+theme_override_font_sizes/normal_font_size = 131
+text = "ALDEA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [connection signal="pressed" from="CenterContainer/ButtonManager/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="CenterContainer/ButtonManager/Options" to="." method="_on_options_pressed"]
 [connection signal="pressed" from="CenterContainer/ButtonManager/Quit" to="." method="_on_quit_pressed"]

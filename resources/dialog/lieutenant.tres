@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Dialog" format=3 uid="uid://bv1l2782omjbt"]
+
+[ext_resource type="Script" uid="uid://b4k2rovm12js6" path="res://scripts/dialog.gd" id="1_31k5o"]
+[ext_resource type="Resource" path="res://resources/characters/lieutenant.tres" id="2_lt"]
+[ext_resource type="Script" uid="uid://bqkkmb4luenmw" path="res://scripts/dialog_choice.gd" id="3_choice"]
+[ext_resource type="Resource" path="res://resources/dialog/lieutenant_knife.tres" id="4_next"]
+
+[sub_resource type="Resource" id="Resource_player_reply"]
+script = ExtResource("3_choice")
+text = "Just here to help, I spoke with the president. Said an ex-WeC is priceless for the resistance."
+next = ExtResource("4_next")
+
+[resource]
+script = ExtResource("1_31k5o")
+speaker = ExtResource("2_lt")
+lines = Array[String](["(without looking up)
+Hey. Got a lighter?", "(looks up at the player)
+Huh. Never seen your face around here before."])
+choices = Array[ExtResource("3_choice")]([SubResource("Resource_player_reply")])
+metadata/_custom_type_script = "uid://b4k2rovm12js6"

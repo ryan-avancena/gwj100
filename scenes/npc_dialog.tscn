@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dwb0fum3hqlnc" path="res://scripts/npc_dialog.gd" id="1_l38uh"]
 [ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="2_uhh60"]
 [ext_resource type="FontFile" uid="uid://v8gibwesd62h" path="res://assets/fonts/Cutive_Mono/CutiveMono-Regular.ttf" id="3_5m3vx"]
+[ext_resource type="FontFile" uid="uid://xpqylo84i1gt" path="res://assets/fonts/SpecialElite-Regular.ttf" id="3_r28e6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d8ebp"]
 
@@ -25,6 +26,7 @@ grow_vertical = 2
 color = Color(0.1764706, 0.05490196, 0.011764706, 1)
 
 [node name="Panel" type="Panel" parent="." unique_id=1259677003]
+visible = false
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -71,37 +73,47 @@ unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("2_uhh60")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=755194583]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1494040627]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_bottom = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer" unique_id=755194583]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1191419326]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1191419326]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_fonts/font = ExtResource("3_5m3vx")
+theme_override_fonts/font = ExtResource("3_r28e6")
 theme_override_font_sizes/font_size = 24
 text = "Character"
+vertical_alignment = 1
 
-[node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1899098792]
+[node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1899098792]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_fonts/normal_font = ExtResource("3_5m3vx")
+theme_override_fonts/normal_font = ExtResource("3_r28e6")
 text = "sample dialog here ..."
 fit_content = true
 
-[node name="ButtonRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=221085612]
+[node name="Choices" type="VBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1584263907]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ButtonRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=221085612]
 layout_mode = 2
 alignment = 2
 
-[node name="Next" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/ButtonRow" unique_id=1386781715]
+[node name="Next" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/ButtonRow" unique_id=1386781715]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_5m3vx")
 text = "Next"
 
-[node name="Close" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/ButtonRow" unique_id=1097511819]
+[node name="Close" type="Button" parent="PanelContainer/MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/ButtonRow" unique_id=1097511819]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_5m3vx")

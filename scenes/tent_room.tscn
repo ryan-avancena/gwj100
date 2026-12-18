@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://coqjbd5gtaohe"]
 
-[ext_resource type="Script" uid="uid://cxvwwsw57ua2y" path="res://scenes/tent_room.gd" id="1_y6ber"]
-[ext_resource type="Texture2D" uid="uid://1sboiiexolhk" path="res://assets/inside-tent.jpg" id="2_tm5c4"]
+[ext_resource type="Script" uid="uid://cxvwwsw57ua2y" path="res://scripts/tent_room.gd" id="1_y6ber"]
+[ext_resource type="Texture2D" uid="uid://r60motgedqgt" path="res://assets/tent_room.png" id="2_vn6j6"]
 [ext_resource type="Script" uid="uid://kkps8gah2hx1" path="res://scripts/exit_tent.gd" id="3_dk2vs"]
 [ext_resource type="Texture2D" uid="uid://c37s4hc6ywjdv" path="res://icon.svg" id="3_tm5c4"]
 [ext_resource type="PackedScene" uid="uid://7gqsibfyx36" path="res://scenes/computer.tscn" id="5_fc7hk"]
@@ -14,22 +14,30 @@ size = Vector2(128, 128)
 script = ExtResource("1_y6ber")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1181642879]
-position = Vector2(641.25, 423)
-scale = Vector2(2.7448978, 3.0634146)
-texture = ExtResource("2_tm5c4")
+position = Vector2(641.31903, 413.5)
+scale = Vector2(2.744978, 2.7041237)
+texture = ExtResource("2_vn6j6")
 
 [node name="ExitTent" type="Area2D" parent="." unique_id=220563847]
 position = Vector2(606, 444)
 script = ExtResource("3_dk2vs")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ExitTent" unique_id=201558955]
+position = Vector2(2220, -1163)
 shape = SubResource("RectangleShape2D_d8ebp")
 
 [node name="Sprite2D" type="Sprite2D" parent="ExitTent" unique_id=737607747]
+position = Vector2(2219, -1167)
 texture = ExtResource("3_tm5c4")
 
 [node name="Computer" parent="." unique_id=224501320 instance=ExtResource("5_fc7hk")]
+visible = false
 
 [node name="UI" type="Node" parent="." unique_id=547570946]
 
 [node name="ComputerScreen" parent="UI" unique_id=1606791965 instance=ExtResource("6_vn6j6")]
+visible = false
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=911402764]
+position = Vector2(661, 404)
+zoom = Vector2(0.25, 0.25)
